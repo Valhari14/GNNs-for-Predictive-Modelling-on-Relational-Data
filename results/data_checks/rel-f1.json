@@ -1,0 +1,35 @@
+{
+  "tables": {
+    "races": 820,
+    "qualifying": 4082,
+    "constructor_standings": 10170,
+    "standings": 28115,
+    "constructors": 211,
+    "drivers": 857,
+    "constructor_results": 9408,
+    "circuits": 77,
+    "results": 20323
+  },
+  "splits": {
+    "train": 1353,
+    "val": 588,
+    "test": 726
+  },
+  "expected": {
+    "train": 1353,
+    "val": 588,
+    "test": 726
+  },
+  "data_state": {
+    "relbench_version": "3.1.0",
+    "val_timestamp": "2005-01-01 00:00:00",
+    "test_timestamp": "2010-01-01 00:00:00",
+    "hf_snapshots": [
+      {
+        "datasets--stanford-star--relbench-v1": [
+          "21d7284df2a9621c71f21bc4a1a30b7e8effb8dd"
+        ]
+      }
+    ]
+  }
+}

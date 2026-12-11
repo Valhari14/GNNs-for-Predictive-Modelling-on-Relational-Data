@@ -1,0 +1,15 @@
+{
+  "python": "3.10.20",
+  "torch": "2.5.1+cu121",
+  "cuda_torch_build": "12.1",
+  "cuda_available": true,
+  "gpu": "NVIDIA A30, 590.48.01, 24576 MiB",
+  "torch_geometric": "2.8.0.post1",
+  "pyg-lib": "0.4.0+pt25cu121",
+  "pytorch-frame": "0.3.0",
+  "relbench": "3.1.0",
+  "sentence-transformers": "5.7.0",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "huggingface_hub": "0.36.2"
+}

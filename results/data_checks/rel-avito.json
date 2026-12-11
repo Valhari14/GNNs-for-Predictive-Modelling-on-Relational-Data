@@ -1,0 +1,39 @@
+{
+  "tables": {
+    "VisitStream": 5277861,
+    "AdsInfo": 5960558,
+    "SearchStream": 7107277,
+    "SearchInfo": 1987156,
+    "Category": 68,
+    "PhoneRequestsStream": 244435,
+    "UserInfo": 98250,
+    "Location": 3512
+  },
+  "splits": {
+    "train": 59454,
+    "val": 21183,
+    "test": 47996
+  },
+  "expected": {
+    "train": 59454,
+    "val": 21183,
+    "test": 47996
+  },
+  "data_state": {
+    "relbench_version": "3.1.0",
+    "val_timestamp": "2015-05-08 00:00:00",
+    "test_timestamp": "2015-05-14 00:00:00",
+    "hf_snapshots": [
+      {
+        "datasets--stanford-star--relbench-v1": [
+          "21d7284df2a9621c71f21bc4a1a30b7e8effb8dd"
+        ]
+      },
+      {
+        "datasets--stanford-star--relbench-v2-extra": [
+          "6b02dae348f68ecf5b08d8587ccdc839c2c33e3e"
+        ]
+      }
+    ]
+  }
+}

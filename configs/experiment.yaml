@@ -1,0 +1,26 @@
+# Experiment settings. Decisions and reasons: PLAN.md.
+
+# Fixed for every model and database.
+fixed:
+  optimizer: adam
+  loss: bce_with_logits
+  metric: roc_auc
+  num_neighbors: [512, 256]     # 2 sampled hops for every depth
+  temporal_strategy: uniform
+  max_epochs: 50                # early stopping on validation AUROC
+  patience: 5
+  max_steps_per_epoch: 2000     # RelBench example
+  include_task_tables: none     # RelBench default; label tables not added to the graph
+  upto_test_timestamp: true     # RelBench default evaluation regime
+  num_workers: 0
+  tuning_seed: 0
+  final_seeds: [1, 2, 3]
+
+# Tuned: every model is trained on every combination (attention models also over heads).
+grid:
+  lr: [0.001, 0.005, 0.01]
+  batch_size: [256, 512]
+  channels: [128, 256]
+  num_layers: [1, 2]
+  dropout: [0.0, 0.2]
+  heads: [1, 2, 4, 8]           # attention models only

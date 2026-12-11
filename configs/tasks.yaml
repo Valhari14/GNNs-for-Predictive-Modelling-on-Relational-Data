@@ -1,0 +1,13 @@
+# Database -> task, expected split sizes (brief Section 3.2), published GraphSAGE test AUROC.
+rel-f1:
+  task: driver-top3
+  expected: {train: 1353, val: 588, test: 726}
+  published_graphsage: 75.54    # RelBench v1, ± 0.63 SD over 5 runs
+rel-avito:
+  task: user-clicks
+  expected: {train: 59454, val: 21183, test: 47996}
+  published_graphsage: 65.90    # RelBench v1, ± 1.95 SD over 5 runs
+rel-arxiv:
+  task: paper-citation
+  expected: {train: 534233, val: 155845, test: 193696}
+  published_graphsage: 82.50    # RelBench v2, ± 0.04 SD over 5 runs
